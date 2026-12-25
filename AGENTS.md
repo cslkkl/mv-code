@@ -10,6 +10,10 @@
 - 产物与验证记录见 [docs/verification.md](docs/verification.md)；`agents/openai.yaml` 是 agent 配置。
 - 设计说明 → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
-## 待办
+## 常用命令
 
-- [ ] 自动化检查（链接校验 / 换行校验）与 CI 尚未接入。
+- `python scripts/check_markdown_links.py`（与 CI 同款；只验相对链接）
+
+## 验证快照
+
+- 2026-12-25：`scripts/check_markdown_links.py` + `.github/workflows/ci.yml` 接入；checked 8 links，0 errors。
